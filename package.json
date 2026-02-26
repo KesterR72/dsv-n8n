@@ -1,0 +1,48 @@
+{
+  "name": "dsv-n8n",
+  "version": "1.0.1",
+  "description": "A local-first CLI to simplify n8n Docker Compose setups.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "dsv-n8n": "./index.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "n8n",
+    "automation",
+    "docker",
+    "cli",
+    "workflow",
+    "datascienceville"
+  ],
+  "author": {
+    "name": "DataScience Ville",
+    "url": "https://datascienceville.com/web-tools"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KesterR72/dsv-n8n.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KesterR72/dsv-n8n/issues"
+  },
+  "homepage": "https://datascienceville.com/dsv-n8n",
+  "license": "MIT",
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "commander": "^11.1.0",
+    "figlet": "^1.7.0",
+    "gradient-string": "^2.0.2",
+    "picocolors": "^1.0.0",
+    "update-notifier": "^6.0.2"
+  }
+}
